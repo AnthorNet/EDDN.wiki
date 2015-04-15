@@ -24,39 +24,40 @@ The body of the request should be a JSON-format message containing the market da
 
 The exact format specification is still under development, but will be along the lines of the following:
 
-{
-    "$schemaRef": "http://schemas.elite-markets.net/eddn/commodity/2",
-    "header": {
-        "uploaderID": "abcdef0123456789",
-        "softwareName": "My Awesome Market Uploader",
-        "softwareVersion": "v3.14"
-    },
-    "message": {
-        "systemName": "Eranin",
-        "stationName": "Azeban Orbital",
-        "timestamp": "2014-11-17T12:34:56+00:00",
-        "commodities" : [
-          {
-            "name": "leather",
-            "buyPrice": 0,
-            "supply": 0,
-            "supplyLevel": "Low",
-            "sellPrice": 0,
-            "demand": 0,
-            "demandLevel": "Med"
-          },
-          {
-            "name": "explosives",
-            "buyPrice": 1000,
-            "supply": 0,
-            "supplyLevel": "Low",
-            "sellPrice": 0,
-            "demand": 0,
-            "demandLevel": "Med"
-          }
-        ]
+    {
+        "$schemaRef": "http://schemas.elite-markets.net/eddn/commodity/2",
+        "header": {
+            "uploaderID": "abcdef0123456789",
+            "softwareName": "My Awesome Market Uploader",
+            "softwareVersion": "v3.14"
+        },
+        "message": {
+            "systemName": "Eranin",
+            "stationName": "Azeban Orbital",
+            "timestamp": "2014-11-17T12:34:56+00:00",
+            "commodities" : [
+                {
+                    "name": "leather",
+                    "buyPrice": 0,
+                    "supply": 0,
+                    "supplyLevel": "Low",
+                    "sellPrice": 0,
+                    "demand": 0,
+                    "demandLevel": "Med"
+                },
+                {
+                    "name": "explosives",
+                    "buyPrice": 1000,
+                    "supply": 0,
+                    "supplyLevel": "Low",
+                    "sellPrice": 0,
+                    "demand": 0,
+                    "demandLevel": "Med"
+                }
+            ]
+        }
     }
-}
+
 This is a very similar format to that used by the short-lived EMDN service, so existing clients should be able to work with it with only minor modifications. Note that ordering of properties is not considered significant in JSON objects.
 
 It is expected that other types of data will be carried by the EDDN; the special '$schemaRef' property of the message can be used to determine what sort of message is being sent, and what version of the format spec is being used.
