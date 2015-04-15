@@ -65,6 +65,7 @@ It is expected that other types of data will be carried by the EDDN; the special
 You MUST include a '$schemaRef' property in the root object of your message. The $schemaRef MUST be one of the following:
 * http://schemas.elite-markets.net/eddn/commodity/1 for commodity price data messages
 * http://schemas.elite-markets.net/eddn/commodity/1/test for testing commodity price data messages
+* http://schemas.elite-markets.net/eddn/commodity/2 for commodities price data messages
 * http://example.com for testing arbitrary JSON - no further validation is applied
 
 ## Other developers (data users)
