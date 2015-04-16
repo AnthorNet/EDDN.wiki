@@ -24,6 +24,7 @@ The body of the request should be a JSON-format message containing the market da
 
 The exact format specification is still under development, but will be along the lines of the following:
 
+```JSON
     {
         "$schemaRef": "http://schemas.elite-markets.net/eddn/commodity/1",
         "header": {
@@ -42,6 +43,7 @@ The exact format specification is still under development, but will be along the
             "timestamp": "2014-11-17T12:34:56+00:00"
         }
     }
+```
 
 This is a very similar format to that used by the short-lived EMDN service, so existing clients should be able to work with it with only minor modifications. Note that ordering of properties is not considered significant in JSON objects.
 
