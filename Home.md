@@ -65,7 +65,7 @@ You'll need to use your ZeroMQ library to connect to that stream, then zlib-deco
 
 Consumers of data SHOULD examine the $schemaRef property to determine what kind of message has been received, and what if any processing to carry out on the data.
 
-A sample client application is at https://github.com/jamesremuscat/EDDN/blob/master/src/eddn/Client.py - it simply dumps the data to the console. You'll probably want to do something more exciting with it!
+A sample client application is at https://github.com/jamesremuscat/EDDN/blob/master/examples/Python/Client.py - it simply dumps the data to the console. You'll probably want to do something more exciting with it!
 
 # Contact
 
