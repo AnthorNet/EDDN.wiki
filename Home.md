@@ -23,7 +23,7 @@ If you use one of the following trading tools then you're already taking advanta
 | [Thrudd's Trading Tools](http://www.elitetradingtool.co.uk/) | Thrudd     |
 
 
-If so, please consider running one of the following apps to contribute data to EDDN for your own and others' benefit:
+If you're playing E:D on PC or Mac please consider running one of the following apps to contribute data to EDDN for your own and others' benefit:
 
 | Tool                                                                              | Commander  |
 | --------------------------------------------------------------------------------- | ---------- |
