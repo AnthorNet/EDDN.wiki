@@ -71,7 +71,7 @@ The body of the request should be a JSON-format message corresponding to one of 
 
 There are two readily accessible sources for this data; the [Companion API](https://forums.frontier.co.uk/showthread.php?t=218658&p=3371472#post3371472) which supplies data that can be used for the commodity, outfitting and shipyard schemas and (from E:D 2.2) the [Journal](http://hosting.zaonce.net/community/journal/v3/Journal_Manual.doc) which supplies data that can be used for the journal and blackmarket schemas.
 
-EDDN is intended to transport generic data not specific to any particular Cmdr, and to reflect the data that a player would see if they were docked at the station / scanning the planet / etc. To that end, uploading apps should ensure that messages do not contain any Cmdr-specific data (other than uploaderID). In practice this means:
+EDDN is intended to transport generic data not specific to any particular Cmdr, and to reflect the data that a player would see if they were docked at the station / scanning the planet / etc. To that end, uploading apps SHOULD ensure that messages do not contain any Cmdr-specific data (other than uploaderID). In practice this means:
 
 * commodity: Skip commodities with "categoryname" == "NonMarketable" (i.e. limpets - not purchasable in station market).
 * outfitting: Skip items whose availability depends on the Cmdr's status rather than on the station. Namely:
@@ -79,7 +79,7 @@ EDDN is intended to transport generic data not specific to any particular Cmdr, 
   - Items that have a non-null "sku" property, unless its "ELITE_HORIZONS_V_PLANETARY_LANDINGS" (i.e. PowerPlay items).
   - The "Int_PlanetApproachSuite" module (not purchasable in station outfitting).
 * shipyard: *Include* ships listed in the "unavailable_list" (i.e. available at this station, but not to this Cmdr).
-* journal/docked: Strip out the "CockpitBreach" proprty.
+* journal/docked: Strip out the "CockpitBreach" property.
 * journal/FDSJump: Strip out the "BoostUsed", "FuelLevel", "FuelUsed" and "JumpDist" properties.
 
 Some of these requirements are also enforced by the schemas.
