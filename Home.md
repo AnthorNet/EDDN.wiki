@@ -73,14 +73,14 @@ There are two readily accessible sources for this data; the [Companion API](http
 
 EDDN is intended to transport generic data not specific to any particular Cmdr, and to reflect the data that a player would see if they were docked at the station / scanning the planet / etc. To that end, uploading apps SHOULD ensure that messages do not contain any Cmdr-specific data (other than uploaderID). In practice this means:
 
-* commodity: Skip commodities with "categoryname" == "NonMarketable" (i.e. limpets - not purchasable in station market).
+* commodity: Skip commodities with `"categoryname": "NonMarketable"` (i.e. limpets - not purchasable in station market).
 * outfitting: Skip items whose availability depends on the Cmdr's status rather than on the station. Namely:
-  - Items that aren't weapons, standard modules, internal modules or armour (i.e. bobbleheads, decals, paintjobs and shipkits).
-  - Items that have a non-null "sku" property, unless its "ELITE_HORIZONS_V_PLANETARY_LANDINGS" (i.e. PowerPlay items).
-  - The "Int_PlanetApproachSuite" module (not purchasable in station outfitting).
-* shipyard: *Include* ships listed in the "unavailable_list" (i.e. available at this station, but not to this Cmdr).
-* journal/docked: Strip out the "CockpitBreach" property.
-* journal/FDSJump: Strip out the "BoostUsed", "FuelLevel", "FuelUsed" and "JumpDist" properties.
+  - Items that aren't weapons/utilities (`Hpt_*`), standard/internal modules (`Int_*`) or armour (`*_Armour_*`) (i.e. bobbleheads, decals, paintjobs and shipkits).
+  - Items that have a non-null `"sku"` property, unless its `"ELITE_HORIZONS_V_PLANETARY_LANDINGS"` (i.e. PowerPlay items).
+  - The `"Int_PlanetApproachSuite"` module (not purchasable in station outfitting).
+* shipyard: *Include* ships listed in the `"unavailable_list"` property (i.e. available at this station, but not to this Cmdr).
+* journal/docked: Strip out the `"CockpitBreach"` property.
+* journal/FDSJump: Strip out the `"BoostUsed"`, `"FuelLevel"`, `"FuelUsed"` and `"JumpDist"` properties.
 
 Some of these requirements are also enforced by the schemas.
 
