@@ -34,7 +34,7 @@ If so, please consider running one of the following apps to contribute data to E
 | [Elite Virtual Assistant](https://itunes.apple.com/us/app/eva/id1098763533)       |            |
 | [Trade Dangerous + EDAPI](https://bitbucket.org/orphu/edapi/overview/)            | orphu      |
 
-If you're preferred trading tool or app isn't on these lists ask the developer to incorporate support for EDDN!
+If your preferred trading tool or app isn't on these lists ask the developer to incorporate support for EDDN!
 
 
 ## App developers (data uploaders)
