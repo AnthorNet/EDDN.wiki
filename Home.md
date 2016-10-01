@@ -37,7 +37,7 @@ If so, please consider running one of the following apps to contribute data to E
 If you're preferred trading tool or app isn't on these lists ask the developer to incorporate support for EDDN!
 
 
-## Trading software developers
+## App developers (data uploaders)
 
 To upload market data to EDDN, you'll need to make a POST request to the URL:
 
@@ -84,7 +84,7 @@ EDDN is intended to transport generic data not specific to any particular Cmdr, 
 
 Some of these requirements are also enforced by the schemas.
 
-## Other developers (data users)
+## Trading tool developers (data consumers)
 
 EDDN provides a continuous stream of information from uploaders. To use this data you'll need to connect to the stream using ZeroMQ (a library is probably available for your language of choice).
 
