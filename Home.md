@@ -99,6 +99,6 @@ Sample applications are [available](https://github.com/jamesremuscat/EDDN/blob/m
 
 # Contact
 
-* [EDCD Discord](https://discord.gg/EnDfN)
+* [EDCD Discord](https://discord.gg/DfCjGXq)
 * [E:D forum thread](https://forums.frontier.co.uk/showthread.php?t=57986)
 * [E-mail bugs@elite-markets.net](mailto:bugs@elite-markets.net)
