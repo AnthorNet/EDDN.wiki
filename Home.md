@@ -21,14 +21,16 @@ If you use one of the following trading tools then you're already taking advanta
 | [Maddavo's Market Share](http://www.davek.com.au/td/)        | maddavo    |
 | [Roguey's](http://roguey.co.uk/elite-dangerous/)             | Roguey     |
 | [Thrudd's Trading Tools](http://www.elitetradingtool.co.uk/) | Thrudd     |
+| [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones |
 
+  
 
 If you're playing E:D on PC or Mac please consider running one of the following apps to contribute data to EDDN for your own and others' benefit:
 
 | Tool                                                                              | Commander  |
 | --------------------------------------------------------------------------------- | ---------- |
 | [E:D Market Connector](https://github.com/Marginal/EDMarketConnector/wiki)        | Otis B.    |
-| [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke       |
+| [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones |
 | [edce-client](https://github.com/Andargor/edce-client/)                           | Andargor   |
 | [Elite G19s Companion app](https://forums.frontier.co.uk/showthread.php/226782)   | MagicMau   |
 | [Elite Virtual Assistant](https://itunes.apple.com/us/app/eva/id1098763533)       |            |
