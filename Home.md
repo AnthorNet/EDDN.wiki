@@ -22,7 +22,7 @@ If you use one of the following trading tools then you're already taking advanta
 | [Roguey's](http://roguey.co.uk/elite-dangerous/)             | Roguey     |
 | [Thrudd's Trading Tools](http://www.elitetradingtool.co.uk/) | Thrudd     |
 | [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones |
-
+| [edda](https://github.com/troydm/edda/)                      | troydm |
   
 
 If you're playing E:D on PC or Mac please consider running one of the following apps to contribute data to EDDN for your own and others' benefit:
