@@ -86,6 +86,8 @@ EDDN is intended to transport generic data not specific to any particular Cmdr a
 
 Some of these requirements are also enforced by the schemas.
 
+You MUST NOT send information from Beta versions of the game universe using these schemas. You MAY send such information using the .../test versions of these schemas.
+
 ## Trading tool developers (data consumers)
 
 EDDN provides a continuous stream of information from uploaders. To use this data you'll need to connect to the stream using ZeroMQ (a library is probably available for your language of choice).
