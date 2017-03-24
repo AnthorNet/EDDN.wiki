@@ -8,7 +8,7 @@ EDDN is not run by or affiliated with [Frontier Developments](http://www.frontie
 
 How you use EDDN depends on who you are:
 
-[## Trading software users](#EDDN_listeners)
+## [Trading software users](#listeners)
 
 If you use one of the following trading tools then you're already taking advantage of data supplied by the EDDN network:
 
@@ -25,7 +25,7 @@ If you use one of the following trading tools then you're already taking advanta
 | [edda](https://github.com/troydm/edda/)                      | troydm |
   
 
-## [Player tools](#player_tools)
+## [Player tools](#playertools)
 If you're playing E:D on PC or Mac please consider running one of the following apps to contribute data to EDDN for your own and others' benefit:
 
 | Tool                                                                              | Commander     |
