@@ -27,14 +27,15 @@ If you use one of the following trading tools then you're already taking advanta
 
 If you're playing E:D on PC or Mac please consider running one of the following apps to contribute data to EDDN for your own and others' benefit:
 
-| Tool                                                                              | Commander  |
-| --------------------------------------------------------------------------------- | ---------- |
-| [E:D Market Connector](https://github.com/Marginal/EDMarketConnector/wiki)        | Otis B.    |
-| [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones |
-| [edce-client](https://github.com/Andargor/edce-client/)                           | Andargor   |
-| [Elite G19s Companion app](https://forums.frontier.co.uk/showthread.php/226782)   | MagicMau   |
-| [Elite Virtual Assistant](https://itunes.apple.com/us/app/eva/id1098763533)       |            |
-| [Trade Dangerous + EDAPI](https://bitbucket.org/orphu/edapi/overview/)            | orphu      |
+| Tool                                                                              | Commander     |
+| --------------------------------------------------------------------------------- | ------------- |
+| [E:D Market Connector](https://github.com/Marginal/EDMarketConnector/wiki)        | Otis B.       |
+| [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones    |
+| [edce-client](https://github.com/Andargor/edce-client/)                           | Andargor      |
+| [EDDI](https://github.com/cmdrmcdonald/EliteDangerousDataProvider)                | cmdrmcdonald  |
+| [Elite G19s Companion app](https://forums.frontier.co.uk/showthread.php/226782)   | MagicMau      |
+| [Elite Virtual Assistant](https://itunes.apple.com/us/app/eva/id1098763533)       |               |
+| [Trade Dangerous + EDAPI](https://bitbucket.org/orphu/edapi/overview/)            | orphu         |
 
 If your preferred trading tool or app isn't on these lists ask the developer to incorporate support for EDDN!
 
