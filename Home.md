@@ -8,7 +8,7 @@ EDDN is not run by or affiliated with [Frontier Developments](http://www.frontie
 
 How you use EDDN depends on who you are:
 
-## [Trading software users](#EDDN_listeners)
+[## Trading software users](#EDDN_listeners)
 
 If you use one of the following trading tools then you're already taking advantage of data supplied by the EDDN network:
 
