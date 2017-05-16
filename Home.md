@@ -75,6 +75,8 @@ The body of the request should be a JSON-format message corresponding to one of 
 
 There are two readily accessible sources for this data; the [Companion API](https://forums.frontier.co.uk/showthread.php?t=218658&p=3371472#post3371472) which supplies data that can be used for the commodity, outfitting and shipyard schemas and (from E:D 2.2) the [Journal](http://hosting.zaonce.net/community/journal/v10/Journal_Manual_v10.pdf) which supplies data that can be used for the journal and blackmarket schemas.
 
+When using the Companion API please be aware that the server that supplies this data sometimes lags behind the game. You MUST check in the data from the API that the Cmdr is docked (`["commander"]["docked"]` is `True`) and that the station and system (`["lastStarport"]["name"]` and `["lastSystem"]["name"]`) match those reported from the Journal before sending the data to EDDN in the commodity, outfitting and shipyard schemas.
+
 EDDN is intended to transport generic data not specific to any particular Cmdr and to reflect the data that a player would see in-game in station services or the local map. To that end, uploading apps SHOULD ensure that messages do not contain any Cmdr-specific data (other than uploaderID). In practice this means:
 
 * commodity: Skip commodities with `"categoryname": "NonMarketable"` (i.e. limpets - not purchasable in station market).
