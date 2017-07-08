@@ -74,7 +74,7 @@ The body of the request should be a JSON-format message corresponding to one of 
 }
 ```
 
-There are two readily accessible sources for this data; the [Companion API](https://forums.frontier.co.uk/showthread.php?t=218658&p=3371472#post3371472) which supplies data that can be used for the commodity, outfitting and shipyard schemas and (from E:D 2.2) the [Journal](http://hosting.zaonce.net/community/journal/v10/Journal_Manual_v10.pdf) which supplies data that can be used for the journal and blackmarket schemas.
+There are two readily accessible sources for this data; the [Companion API](https://forums.frontier.co.uk/showthread.php?t=218658&p=3371472#post3371472) which supplies data that can be used for the commodity, outfitting and shipyard schemas and (from E:D 2.2) the [Journal](http://hosting.zaonce.net/community/journal/v11/Journal_Manual_v11.pdf) which supplies data that can be used for the journal and blackmarket schemas.
 
 When using the Companion API please be aware that the server that supplies this data sometimes lags behind the game - usually by a few seconds, sometimes by minutes. You MUST check in the data from the API that the Cmdr is docked (`["commander"]["docked"]` is `True`) and that the station and system (`["lastStarport"]["name"]` and `["lastSystem"]["name"]`) match those reported from the Journal before using the data for the commodity, outfitting and shipyard schemas.
 
