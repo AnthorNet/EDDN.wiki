@@ -87,7 +87,7 @@ EDDN is intended to transport generic data not specific to any particular Cmdr a
   - The `"Int_PlanetApproachSuite"` module (not purchasable in station outfitting).
 * shipyard: *Include* ships listed in the `"unavailable_list"` property (i.e. available at this station, but not to this Cmdr).
 * journal/docked: Strip out the `"CockpitBreach"` property.
-* journal/FDSJump: Strip out the `"BoostUsed"`, `"FuelLevel"`, `"FuelUsed"` and `"JumpDist"` properties.
+* journal/FSDJump: Strip out the `"BoostUsed"`, `"FuelLevel"`, `"FuelUsed"` and `"JumpDist"` properties.
 
 Some of these requirements are also enforced by the schemas.
 
