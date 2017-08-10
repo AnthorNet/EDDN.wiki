@@ -103,7 +103,7 @@ Currently available relays:
 
 You'll need to use your ZeroMQ library to connect to that stream, then zlib-decompress (as simple as zlib.decompress(message) in Python!) the messages as they come over the stream. And that's all - you then have access to all the data being uploaded to the network, almost instantly.
 
-Consumers of data SHOULD examine the $schemaRef property to determine what kind of message has been received, and what if any processing to carry out on the data.
+Consumers of data SHOULD examine the $schemaRef property to determine what kind of message has been received, and what if any processing to carry out on the data. You don't need to validate received messages against their schema since the Relay does this before forwarding. You SHOULD ignore (or log) fields and Journal event types that you don't recognise.
 
 Sample applications are [available](https://github.com/EDSM-NET/EDDN/tree/master/examples). These simply dump the data to the console - you'll probably want to do something more exciting with it!
 
