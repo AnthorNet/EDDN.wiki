@@ -80,7 +80,7 @@ When using the Companion API please be aware that the server that supplies this 
 
 EDDN is intended to transport generic data not specific to any particular Cmdr and to reflect the data that a player would see in-game in station services or the local map. To that end, uploading apps SHOULD ensure that messages do not contain any Cmdr-specific data (other than uploaderID). In practice this means:
 
-* commodity: Skip commodities with `"categoryname": "NonMarketable"` (i.e. limpets - not purchasable in station market).
+* commodity: Skip commodities with `"categoryname": "NonMarketable"` (i.e. Limpets - not purchasable in station market) or `"legality"`: non-empty string (not normally traded at this station market).
 * outfitting: Skip items whose availability depends on the Cmdr's status rather than on the station. Namely:
   - Items that aren't weapons/utilities (`Hpt_*`), standard/internal modules (`Int_*`) or armour (`*_Armour_*`) (i.e. bobbleheads, decals, paintjobs and shipkits).
   - Items that have a non-null `"sku"` property, unless its `"ELITE_HORIZONS_V_PLANETARY_LANDINGS"` (i.e. PowerPlay items).
