@@ -33,7 +33,7 @@ If you're playing E:D on PC or Mac please consider running one of the following 
 | [E:D Market Connector](https://github.com/Marginal/EDMarketConnector/wiki)        | Otis B.       |
 | [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones    |
 | [edce-client](https://github.com/Andargor/edce-client/)                           | Andargor      |
-| [EDDI](https://github.com/EDCD/EDDI)                                              | cmdrmcdonald  |
+| [EDDI](https://github.com/EDCD/EDDI)                                              | VerticalBlank, Hoodathunk, T'Kael |
 | [EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)                         | Finwen        |
 | [Elite G19s Companion app](https://forums.frontier.co.uk/showthread.php/226782)   | MagicMau      |
 | [Elite Virtual Assistant](https://itunes.apple.com/us/app/eva/id1098763533)       |               |
