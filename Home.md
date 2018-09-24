@@ -34,7 +34,7 @@ If you're playing E:D on PC or Mac please consider running one of the following 
 | [edce-client](https://github.com/Andargor/edce-client/)                           | Andargor      |
 | [EDDI](https://github.com/EDCD/EDDI)                                              | VerticalBlank, Hoodathunk, T'Kael |
 | [EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)                         | Finwen        |
-| [EliteLogAgent](https://github.com/DarkWanderer/Elite-Log-Agent)                  | John Kozak    |
+| [Elite Log Agent](https://github.com/DarkWanderer/Elite-Log-Agent)                  | John Kozak    |
 | [Elite G19s Companion app](https://forums.frontier.co.uk/showthread.php/226782)   | MagicMau      |
 | [Elite Virtual Assistant](https://itunes.apple.com/us/app/eva/id1098763533)       |               |
 | [Trade Dangerous + EDAPI](https://bitbucket.org/orphu/edapi/overview/)            | orphu         |
