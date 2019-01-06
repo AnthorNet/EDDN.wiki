@@ -86,9 +86,10 @@ EDDN is intended to transport generic data not specific to any particular Cmdr a
   - Items that have a non-null `"sku"` property, unless its `"ELITE_HORIZONS_V_PLANETARY_LANDINGS"` (i.e. PowerPlay items).
   - The `"Int_PlanetApproachSuite"` module (always available if the user has Horizons).
 * shipyard: *Include* ships listed in the `"unavailable_list"` property (i.e. available at this station, but not to this Cmdr).
-* journal/Docked: Strip out the `"CockpitBreach"` property.
-* journal/FSDJump: Strip out the `"BoostUsed"`, `"FuelLevel"`, `"FuelUsed"` and `"JumpDist"` properties.
-* journal/Location: Strip out the `"Latitude"` and `"Longitude"` properties.
+* journal/Docked: Strip out `"CockpitBreach"` property.
+* journal/FSDJump: Strip out `"Wanted"`, `"BoostUsed"`, `"FuelLevel"`, `"FuelUsed"` and `"JumpDist"` properties.
+* journal/Location: Strip out `"Wanted"`, `"Latitude"` and `"Longitude"` properties.
+* journal/Location and journal/FSDJump: strip `"HappiestSystem"`, `"HomeSystem"`, `"MyReputation"`, `"SquadronFaction"` **faction** properties
 
 Some of these requirements are also enforced by the schemas.
 
