@@ -61,14 +61,20 @@ The body of the request should be a JSON-format message corresponding to one of 
   "message": {
     "systemName": "Munfayl",
     "stationName": "Samson",
+    "marketId": 128023552,
+    "horizons": True,
     "timestamp": "2016-10-01T16:01:18Z",
-    "ships": [
-      "Adder",
-      "Asp_Scout",
-      "CobraMkIII",
-      "Python",
-      "SideWinder",
-      "Viper"
+    "ships":
+      "anaconda",
+      "dolphin",
+      "eagle",
+      "ferdelance",
+      "hauler",
+      "krait_light",
+      "krait_mkii",
+      "mamba",
+      "python",
+      "sidewinder"
     ]
   }
 }
@@ -78,7 +84,7 @@ There are two readily accessible sources for this data; the [Companion API](http
 
 When using the Companion API please be aware that the server that supplies this data sometimes lags behind the game - usually by a few seconds, sometimes by minutes. You MUST check in the data from the API that the Cmdr is docked (`["commander"]["docked"]` is `True`) and that the station and system (`["lastStarport"]["name"]` and `["lastSystem"]["name"]`) match those reported from the Journal before using the data for the commodity, outfitting and shipyard schemas.
 
-EDDN is intended to transport generic data not specific to any particular Cmdr and to reflect the data that a player would see in-game in station services or the local map. To that end, uploading apps SHOULD ensure that messages do not contain any Cmdr-specific data (other than uploaderID). In practice this means:
+EDDN is intended to transport generic data not specific to any particular Cmdr and to reflect the data that a player would see in-game in station services or the local map. To that end, uploading apps SHOULD ensure that messages do not contain any Cmdr-specific data (other than "uploaderID" and the "horizons" flag). In practice this means:
 
 * commodity: Skip commodities with `"categoryname": "NonMarketable"` (i.e. Limpets - not purchasable in station market) or `"legality":` *non-empty string* (not normally traded at this station market).
 * outfitting: Skip items whose availability depends on the Cmdr's status rather than on the station. Namely:
@@ -89,7 +95,7 @@ EDDN is intended to transport generic data not specific to any particular Cmdr a
 * journal/Docked: Strip out `"Wanted"`, `"ActiveFine"`, `"CockpitBreach"` properties
 * journal/FSDJump: Strip out `"Wanted"`, `"BoostUsed"`, `"FuelLevel"`, `"FuelUsed"` and `"JumpDist"` properties.
 * journal/Location: Strip out `"Wanted"`, `"Latitude"` and `"Longitude"` properties.
-* journal/Location and journal/FSDJump: strip `"HappiestSystem"`, `"HomeSystem"`, `"MyReputation"`, `"SquadronFaction"` **faction** properties
+* journal/Location and journal/FSDJump: strip `"HappiestSystem"`, `"HomeSystem"`, `"MyReputation"`, `"SquadronFaction"` properties within the list of `"Factions"`.
 
 Some of these requirements are also enforced by the schemas.
 
