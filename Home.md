@@ -62,9 +62,9 @@ The body of the request should be a JSON-format message corresponding to one of 
     "systemName": "Munfayl",
     "stationName": "Samson",
     "marketId": 128023552,
-    "horizons": True,
+    "horizons": true,
     "timestamp": "2016-10-01T16:01:18Z",
-    "ships":
+    "ships": [
       "anaconda",
       "dolphin",
       "eagle",
