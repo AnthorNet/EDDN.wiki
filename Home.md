@@ -63,7 +63,7 @@ The body of the request should be a JSON-format message corresponding to one of 
     "stationName": "Samson",
     "marketId": 128023552,
     "horizons": true,
-    "timestamp": "2016-10-01T16:01:18Z",
+    "timestamp": "2019-01-08T06:39:43Z",
     "ships": [
       "anaconda",
       "dolphin",
@@ -118,4 +118,3 @@ Sample applications are [available](https://github.com/EDSM-NET/EDDN/tree/master
 
 * [EDCD Discord](https://discord.gg/XBsdCq9)
 * [E:D forum thread](https://forums.frontier.co.uk/showthread.php/361819)
-
