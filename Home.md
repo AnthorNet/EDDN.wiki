@@ -90,7 +90,7 @@ EDDN is intended to transport generic data not specific to any particular Cmdr a
 * outfitting: Skip items whose availability depends on the Cmdr's status rather than on the station. Namely:
   - Items that aren't weapons/utilities (`Hpt_*`), standard/internal modules (`Int_*`) or armour (`*_Armour_*`) (i.e. bobbleheads, decals, paintjobs and shipkits).
   - Items that have a non-null `"sku"` property, unless it's `"ELITE_HORIZONS_V_PLANETARY_LANDINGS"` (i.e. PowerPlay and tech broker items).
-  - The `"Int_PlanetApproachSuite"` module (always available if the user has Horizons).
+  - The `"Int_PlanetApproachSuite"` module (for historical reasons).
 * shipyard: *Include* ships listed in the `"unavailable_list"` property (i.e. available at this station, but not to this Cmdr).
 * journal/Docked: Strip out `"Wanted"`, `"ActiveFine"`, `"CockpitBreach"` properties
 * journal/FSDJump: Strip out `"Wanted"`, `"BoostUsed"`, `"FuelLevel"`, `"FuelUsed"` and `"JumpDist"` properties.
