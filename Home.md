@@ -14,7 +14,7 @@ If you use one of the following trading tools then you're already taking advanta
 
 | Tool                                                         | Commander  |
 | ------------------------------------------------------------ | ---------- |
-| [eddb](http://eddb.io/)                                      | themroc    |
+| [EDDB](https://eddb.io/)                                     | themroc    |
 | [EDSM](https://www.edsm.net/)                                | AnthorNet  |
 | [Elite Trade Net](http://etn.io/)                            | Joe113     |
 | [Inara](http://inara.cz)                                     | Artie      |
