@@ -98,7 +98,7 @@ EDDN is intended to transport generic data not specific to any particular Cmdr a
 * journal/Location: Strip out `"Wanted"`, `"Latitude"` and `"Longitude"` properties.
 * journal/Location and journal/FSDJump: strip out `"HappiestSystem"`, `"HomeSystem"`, `"MyReputation"` and `"SquadronFaction"` properties within the list of `"Factions"`.
 
-Some of these requirements are also enforced by the schemas.
+Some of these requirements are also enforced by the schemas, and some of the things the schemas enforce might not be explicitly called out here, so **do** check what you're sending against the schema when implementing sending new events.
 
 You MUST NOT send information from Beta versions of the game universe using these schemas. You MAY send such information using the .../test versions of these schemas.
 
