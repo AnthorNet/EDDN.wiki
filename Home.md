@@ -17,7 +17,6 @@ If you use one of the following trading tools then you're already taking advanta
 | [EDDB](https://eddb.io/)                                     | themroc    |
 | [EDSM](https://www.edsm.net/)                                | AnthorNet  |
 | [Inara](http://inara.cz)                                     | Artie      |
-| [Maddavo's Market Share](http://www.davek.com.au/td/)        | maddavo    |
 | [Roguey's](http://roguey.co.uk/elite-dangerous/)             | Roguey     |
 | [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones |
 | [edda](https://github.com/troydm/edda/)                      | troydm |
