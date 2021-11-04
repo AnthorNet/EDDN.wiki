@@ -27,7 +27,7 @@ If you're playing E:D on PC or Mac please consider running one of the following 
 
 | Tool                                                                              | Commander     |
 | --------------------------------------------------------------------------------- | ------------- |
-| [E:D Market Connector](https://github.com/Marginal/EDMarketConnector/wiki)        | Otis B.       |
+| [E:D Market Connector](https://github.com/EDCD/EDMarketConnector/wiki)        | Otis B. & EDCD team      |
 | [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones    |
 | [edce-client](https://github.com/Andargor/edce-client/)                           | Andargor      |
 | [EDDI](https://github.com/EDCD/EDDI)                                              | VerticalBlank, Hoodathunk, T'Kael |
