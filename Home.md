@@ -18,7 +18,6 @@ If you use one of the following trading tools then you're already taking advanta
 | [EDSM](https://www.edsm.net/)                                | AnthorNet  |
 | [Inara](http://inara.cz)                                     | Artie      |
 | [Roguey's](http://roguey.co.uk/elite-dangerous/)             | Roguey     |
-| [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones |
 | [edda](https://github.com/troydm/edda/)                      | troydm |
   
 
@@ -28,7 +27,6 @@ If you're playing E:D on PC or Mac please consider running one of the following 
 | Tool                                                                              | Commander     |
 | --------------------------------------------------------------------------------- | ------------- |
 | [E:D Market Connector](https://github.com/EDCD/EDMarketConnector/wiki)        | Otis B. & EDCD team      |
-| [ED-Intelligent Boardcomputer Extension](https://github.com/Duke-Jones/ED-IBE)    | Duke Jones    |
 | [EDDI](https://github.com/EDCD/EDDI)                                              | VerticalBlank, Hoodathunk, T'Kael |
 | [EDDiscovery](https://github.com/EDDiscovery/EDDiscovery)                         | Robby       |
 | [Elite Log Agent](https://github.com/DarkWanderer/Elite-Log-Agent)                  | John Kozak    |
