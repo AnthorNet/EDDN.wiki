@@ -46,4 +46,4 @@ Anyone planning to send data too EDDN **MUST** comply with all of the advice in 
 # Contact
 
 * [EDCD Discord](https://discord.gg/XBsdCq9)
-* [E:D forum thread](https://forums.frontier.co.uk/showthread.php/361819)
+* [E:D forum thread](https://forums.frontier.co.uk/threads/elite-dangerous-data-network-eddn.585701/#post-9400060)
