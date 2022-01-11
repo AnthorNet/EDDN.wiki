@@ -1,4 +1,36 @@
-# What is EDDN?
+# **PLEASE CONSULT THE LIVE BRANCH README.MD INSTEAD OF THIS DOCUMENT**
+
+As of January 2022 all documentation is being moved into the source tree so 
+that it can be properly synchronised with any code changes.  Thus please 
+start reading from
+[the live branch main README](https://github.com/EDCD/EDDN/blob/live/README.md)
+.
+
+The text below is only still here as a historical reference.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+.
+
+## What is EDDN?
 
 The **Elite: Dangerous Data Network** is a system for willing Commanders to share dynamic data about the galaxy with others. By pooling data in a common format, tools and analyses can be produced that add an even greater depth and vibrancy to the in-game universe.
 
@@ -37,9 +69,9 @@ If you're playing E:D on PC or Mac please consider running one of the following 
 If your preferred trading tool or app isn't on these lists ask the developer to incorporate support for EDDN!
 
 ## Sending and receiving data
-Please read the all of the [guidance in the main schemas README](https://github.com/EDCD/EDDN/blob/master/schemas/README-EDDN-schemas.md).
+Please read all the [guidance in the main schemas README](https://github.com/EDCD/EDDN/blob/live/schemas/README-EDDN-schemas.md).
 
-Anyone planning to send data too EDDN **MUST** comply with all of the advice in that document, and the individual schema README files as applicable.  It's also the bext resource for those listening to the EDDN data stream.
+Anyone planning to send data too EDDN **MUST** comply with all the advice in that document, and the individual schema README files as applicable.  It's also the bext resource for those listening to the EDDN data stream.
 
 # Contact
 
